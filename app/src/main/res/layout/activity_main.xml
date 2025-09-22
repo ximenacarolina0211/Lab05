@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/lbltitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#5B00B0"
+        android:gravity="center"
+        android:text="Calcular Propina"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <TextView
+        android:id="@+id/lblMonto"
+        android:text="Monto-Total:"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <EditText
+        android:id="@+id/txtMonto"
+        android:hint="Ingrese el Monto a pagar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:id="@+id/lblPropina"
+        android:text="Porcentaje de Propina:"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+    <EditText
+        android:id="@+id/txtPropina"
+        android:hint="Ingrese el % de propina -> 0.2 = 20%"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:id="@+id/lblpersonas"
+        android:text="Porcentaje de Propina:"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+    <EditText
+        android:id="@+id/txtpersona"
+        android:hint="Compartiran la cuenta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <Button
+        android:id="@+id/calcular"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calcular Monto-Final"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/lblresultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/material_dynamic_neutral70"
+        android:gravity="left"
+        android:text="Resultado:"
+        android:textColor="@color/white"
+        android:textColorLink="#0B0A0A"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+
+</LinearLayout>
